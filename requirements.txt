@@ -1,0 +1,6 @@
+sqlmodel            # ORM = SQLAlchemy + Pydantic
+psycopg[binary]     # Postgres driver (sync) - used by scripts 01-05 and Alembic
+asyncpg             # Postgres driver (async) - used by the FastAPI app (07)
+alembic             # database migrations
+python-dotenv       # reads DATABASE_URL from the .env file
+fastapi[standard]   # web framework + "fastapi dev" command
